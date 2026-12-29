@@ -20,7 +20,7 @@ Public downloads for the FOR YOU app (Android TV / Google TV / Android TV Box / 
 - Subtitles and source selection work fully from the remote through the options sheet (focused on the active language/source).
 - Seeking ±10s and play/pause work through the provider command channel on Source 1; opaque sources keep their native remote keys and gain the host Subtitles/Sources/Pointer controls.
 - Virtual pointer mode is now opt-in from the HUD instead of being forced on during playback.
-- Catalog category chips and poster/backdrop card layout from v0.3.0.
+- Catalog category chips and poster/backdrop card layout from the previous release.
 - Android package `tv.foryou.app`, versionCode 4, versionName 0.3.1, minSdk 24, targetSdk 34. Tizen app id `FORYOU2026.FORYOU`.
 
 ### Install
