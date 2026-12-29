@@ -2,29 +2,29 @@
 
 Public downloads for the FOR YOU app (Android TV / Google TV / Android TV Box / Android phones / Samsung Tizen / native smart TVs).
 
-## Latest release — v0.3.2 (native TV BingeAPI pointer fix)
+## Latest release — v0.3.3 (Virtual Mouse for Google TV / Android TV)
 
-- Release page: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/tag/v0.3.2>
-- **Direct APK download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.2/FORYOU-TV-v0.3.2-release.apk>
-- **Tizen WGT download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.2/FORYOU-Tizen-v0.3.2.wgt>
-- Checksums: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.2/SHA256SUMS.txt>
+- Release page: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/tag/v0.3.3>
+- **Direct APK download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.3/FORYOU-TV-v0.3.3-release.apk>
+- **Tizen WGT download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.3/FORYOU-Tizen-v0.3.3.wgt>
+- Checksums: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.3/SHA256SUMS.txt>
 
 | Artifact | Size | SHA-256 |
 |---|---|---|
-| `FORYOU-TV-v0.3.2-release.apk` | 1.5 MB | `6f7707317fbdc49b18c78644f896c91e79697bffa192d67d99126a96573a8eb2` |
-| `FORYOU-Tizen-v0.3.2.wgt` | 277 KB | `f93cc5a0ae831ae3c860fd3364c1cfebbbdbe452165d3389dd15e7b23c13e681` |
+| `FORYOU-TV-v0.3.3-release.apk` | 1.5 MB | `edb9c52d0d2f7c3f1b915f9d11a53f963dddabda9e9a9cdab085d68d54b32f3a` |
+| `FORYOU-Tizen-v0.3.3.wgt` | 278 KB | `93d80424828156b8c3956c9322f7e44a9ef394a67b68141196a2e8d29324f643` |
 
-### What's in v0.3.2
+### What's in v0.3.3
 
-- Native smart TVs (Panasonic VIERA/HbbTV, Samsung Tizen, LG webOS, NetCast, generic SmartTV): the host blue HUD, host virtual cursor and host options sheet are completely removed from the DOM; no Arrow/OK/Media/Menu key is intercepted and the host never sends postMessage seek/toggle/fullscreen. The BingeAPI iframe keeps real keyboard focus so its own arrow pointer moves with the remote D-pad and OK clicks its real Subtitles / Server / Play / ±10s / Fullscreen / Settings controls.
-- The player iframe no longer uses `tabindex="-1"`; no host layer covers the video; `cursor:auto !important` on the player container and iframe.
-- Android TV / Google TV behavior is unchanged: focusable HUD (Play/Pause, seek ±10s, Subtitles, Sources, Fullscreen, on-demand Pointer mode) with D-pad focus rings and Back handling.
-- The Oracle-hosted web UI (`https://141.148.244.25.nip.io`) was updated with the same native-TV fix.
-- Android package `tv.foryou.app`, versionCode 5, versionName 0.3.2, minSdk 24, targetSdk 34. Tizen app id `FORYOU2026.FORYOU`.
+- Android TV / Google TV Virtual Mouse: a visible arrow cursor opens centered on the BingeAPI player, moves with the remote D-pad, and OK performs a real touch click at the exact cursor hotspot inside the BingeAPI iframe (Subtitles, Server/Source, Play/Pause, Seek ±10s, Fullscreen, Settings all respond natively).
+- Host UI (options sheet via MENU, HUD via INFO, error overlay) releases the cursor for the existing focus system and restores it afterwards; source/subtitle reloads re-center the mouse.
+- Back closes playback in one press; media keys keep working.
+- Native smart TVs (Panasonic/Tizen/webOS) unchanged: no host HUD/cursor; BingeAPI keeps its own arrow pointer and receives keys directly.
+- Android package `tv.foryou.app`, versionCode 6, versionName 0.3.3, minSdk 24, targetSdk 34. Tizen app id `FORYOU2026.FORYOU`.
 
 ### Install
 
-- Android TV / Google TV / phone: `adb install -r FORYOU-TV-v0.3.2-release.apk` or download directly on the device.
-- Samsung TV: `sdb push FORYOU-Tizen-v0.3.2.wgt /home/owner/share/tmp/sdk_tools/` then `sdb shell 0 vd_appinstall FORYOU2026.FORYOU /home/owner/share/tmp/sdk_tools/FORYOU-Tizen-v0.3.2.wgt`.
+- Android TV / Google TV / phone: `adb install -r FORYOU-TV-v0.3.3-release.apk` or download directly on the device.
+- Samsung TV: `sdb push FORYOU-Tizen-v0.3.3.wgt /home/owner/share/tmp/sdk_tools/` then `sdb shell 0 vd_appinstall FORYOU2026.FORYOU /home/owner/share/tmp/sdk_tools/FORYOU-Tizen-v0.3.3.wgt`.
 
 All releases: <https://github.com/yusufalelivi11-maker/foryou-releases/releases>
