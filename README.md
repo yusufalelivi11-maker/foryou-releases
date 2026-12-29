@@ -2,29 +2,28 @@
 
 Public downloads for the FOR YOU app (Android TV / Google TV / Android TV Box / Android phones / Samsung Tizen / native smart TVs).
 
-## Latest release — v0.3.3 (Virtual Mouse for Google TV / Android TV)
+## Latest release — v0.3.4 (Native TV Virtual Mouse cursor)
 
-- Release page: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/tag/v0.3.3>
-- **Direct APK download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.3/FORYOU-TV-v0.3.3-release.apk>
-- **Tizen WGT download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.3/FORYOU-Tizen-v0.3.3.wgt>
-- Checksums: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.3/SHA256SUMS.txt>
+- Release page: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/tag/v0.3.4>
+- **Direct APK download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.4/FORYOU-TV-v0.3.4-release.apk>
+- **Tizen WGT download:** <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.4/FORYOU-Tizen-v0.3.4.wgt>
+- Checksums: <https://github.com/yusufalelivi11-maker/foryou-releases/releases/download/v0.3.4/SHA256SUMS.txt>
 
 | Artifact | Size | SHA-256 |
 |---|---|---|
-| `FORYOU-TV-v0.3.3-release.apk` | 1.5 MB | `edb9c52d0d2f7c3f1b915f9d11a53f963dddabda9e9a9cdab085d68d54b32f3a` |
-| `FORYOU-Tizen-v0.3.3.wgt` | 278 KB | `93d80424828156b8c3956c9322f7e44a9ef394a67b68141196a2e8d29324f643` |
+| `FORYOU-TV-v0.3.4-release.apk` | 1.5 MB | `6516922f3a78755998cf2cdff45132e396a1e420fc855ac0648921300dade2a7` |
+| `FORYOU-Tizen-v0.3.4.wgt` | 279 KB | `bfe53a4a48d0d7d426d4db87bfb731e3a708f258f6750f310f229051ebd8c341` |
 
-### What's in v0.3.3
+### What's in v0.3.4
 
-- Android TV / Google TV Virtual Mouse: a visible arrow cursor opens centered on the BingeAPI player, moves with the remote D-pad, and OK performs a real touch click at the exact cursor hotspot inside the BingeAPI iframe (Subtitles, Server/Source, Play/Pause, Seek ±10s, Fullscreen, Settings all respond natively).
-- Host UI (options sheet via MENU, HUD via INFO, error overlay) releases the cursor for the existing focus system and restores it afterwards; source/subtitle reloads re-center the mouse.
-- Back closes playback in one press; media keys keep working.
-- Native smart TVs (Panasonic/Tizen/webOS) unchanged: no host HUD/cursor; BingeAPI keeps its own arrow pointer and receives keys directly.
-- Android package `tv.foryou.app`, versionCode 6, versionName 0.3.3, minSdk 24, targetSdk 34. Tizen app id `FORYOU2026.FORYOU`.
+- Native smart TVs (Panasonic/Tizen/webOS): visible host arrow cursor centered over the BingeAPI player, moved by D-pad, OK clicks the element under the cursor (real DOM click when the player document is accessible; BingeAPI supported postMessage/URL controls for the cross-origin embed). Old host HUD/options sheet remain unmounted.
+- Android TV / Google TV: native Virtual Mouse arrow cursor centered on playback, D-pad moves, OK real touch click, HUD via INFO, options sheet via MENU.
+- Oracle-hosted web UI updated with the same shared UI.
+- Android package `tv.foryou.app`, versionCode 7, versionName 0.3.4, minSdk 24, targetSdk 34. Tizen app id `FORYOU2026.FORYOU`.
 
 ### Install
 
-- Android TV / Google TV / phone: `adb install -r FORYOU-TV-v0.3.3-release.apk` or download directly on the device.
-- Samsung TV: `sdb push FORYOU-Tizen-v0.3.3.wgt /home/owner/share/tmp/sdk_tools/` then `sdb shell 0 vd_appinstall FORYOU2026.FORYOU /home/owner/share/tmp/sdk_tools/FORYOU-Tizen-v0.3.3.wgt`.
+- Android TV / Google TV / phone: `adb install -r FORYOU-TV-v0.3.4-release.apk` or download directly on the device.
+- Samsung TV: `sdb push FORYOU-Tizen-v0.3.4.wgt /home/owner/share/tmp/sdk_tools/` then `sdb shell 0 vd_appinstall FORYOU2026.FORYOU /home/owner/share/tmp/sdk_tools/FORYOU-Tizen-v0.3.4.wgt`.
 
 All releases: <https://github.com/yusufalelivi11-maker/foryou-releases/releases>
